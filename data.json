@@ -1,0 +1,91 @@
+
+{
+  "name": "VINZZ REY",
+  "role": "IT ENTHUSIAST",
+  "description": "Welcome to my digital world. I am passionate about technology, programming, and creative digital experiences.",
+  "about": "Saya adalah seorang pecinta teknologi yang tertarik pada dunia programming, web development, UI design, dan inovasi digital. Saya selalu berusaha menciptakan karya yang kreatif, modern, dan bermanfaat.",
+  "age": "15 Tahun",
+  "location": "Palembang, Indonesia",
+  "status": "Available for Projects",
+  "whatsapp": "6281234567890",
+  "roles": [
+    "WEB DEVELOPER",
+    "PROGRAMMER",
+    "IT ENTHUSIAST",
+    "DIGITAL CREATOR"
+  ],
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/username"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/username"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://tiktok.com/@username"
+    }
+  ],
+  "skills": [
+    {
+      "icon": "⌨",
+      "name": "HTML",
+      "description": "Building website structures.",
+      "level": 90
+    },
+    {
+      "icon": "✦",
+      "name": "CSS",
+      "description": "Creating modern pink hacker designs.",
+      "level": 85
+    },
+    {
+      "icon": "JS",
+      "name": "JavaScript",
+      "description": "Making interactive applications.",
+      "level": 75
+    },
+    {
+      "icon": "◇",
+      "name": "UI/UX DESIGN",
+      "description": "Designing beautiful interfaces.",
+      "level": 80
+    },
+    {
+      "icon": "⌘",
+      "name": "WEB DEVELOPMENT",
+      "description": "Creating responsive websites.",
+      "level": 85
+    },
+    {
+      "icon": "⚡",
+      "name": "TECHNOLOGY",
+      "description": "Exploring new technologies.",
+      "level": 90
+    }
+  ],
+  "services": [
+    {
+      "icon": "🌐",
+      "name": "Website Development",
+      "description": "Professional websites for personal profiles and businesses."
+    },
+    {
+      "icon": "🎨",
+      "name": "UI/UX Design",
+      "description": "Modern, clean, and attractive website interfaces."
+    },
+    {
+      "icon": "💻",
+      "name": "Website Customization",
+      "description": "Custom website features and visual improvements."
+    }
+  ],
+  "statistics": {
+    "projects": "25+",
+    "clients": "15+",
+    "experience": "02+"
+  }
+}
